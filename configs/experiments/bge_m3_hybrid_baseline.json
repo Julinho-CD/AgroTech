@@ -1,0 +1,12 @@
+{
+  "name": "bge_m3_hybrid_baseline",
+  "dataset_path": "data/evaluation/questions_level3.json",
+  "output_dir": "evaluation_runs",
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_version": "v1",
+  "response_model": "deterministic",
+  "retrieval_strategy": "hybrid",
+  "top_k": 5,
+  "reranker_enabled": false,
+  "prompt_version": "v1"
+}

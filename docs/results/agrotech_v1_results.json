@@ -1,0 +1,32 @@
+{
+  "dataset": "data/evaluation/questions_agrotech_v1.json",
+  "dataset_version": "agrotech_v1_evaluation_60",
+  "validated_run_date": "2026-05-19",
+  "questions": 60,
+  "metrics": {
+    "numeric_accuracy": 1.0,
+    "calculation_accuracy": 1.0,
+    "source_accuracy": 1.0,
+    "period_accuracy": 1.0,
+    "account_mapping_accuracy": 0.8542,
+    "citation_coverage": 1.0,
+    "section_completeness": 0.931,
+    "context_precision": 0.8619,
+    "financial_context_recall": 0.8869,
+    "structured_evidence_recall": 0.6622,
+    "cpc_recall": 0.7222,
+    "business_guide_recall": 1.0,
+    "refusal_accuracy": 1.0,
+    "unsupported_claim_rate": 0.1551
+  },
+  "error_counts": {
+    "over_conservative_answer": 9,
+    "unsupported_claim": 9,
+    "wrong_account": 5
+  },
+  "notes": [
+    "Valores e cálculos financeiros são derivados de dados estruturados da DRE.",
+    "CPCs e guias de gestão são usados como contexto, não como fonte de valores financeiros das empresas.",
+    "A execução local de 2026-05-28 usou fallback sem PostgreSQL/pgvector e não substitui a rodada validada."
+  ]
+}

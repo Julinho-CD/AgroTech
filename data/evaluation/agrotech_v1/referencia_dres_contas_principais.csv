@@ -1,0 +1,740 @@
+﻿company,document_year,year,basis,page,account_code,canonical_hint,account_name,value,unit
+BrasilAgro,2020,2020,consolidado,22,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,705206,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,555400,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,384061,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.01.01,revenue_detail_or_net,Receita Líquida,487568,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.01.01,revenue_detail_or_net,Receita Líquida,357910,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.01.01,revenue_detail_or_net,Receita Líquida,244278,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,160371,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,56718,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,99083,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-483813,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-319214,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-228319,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.03,gross_profit,Resultado Bruto,221393,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.03,gross_profit,Resultado Bruto,236186,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.03,gross_profit,Resultado Bruto,155742,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.04,operating_expenses,Despesas/Receitas Operacionais,-57109,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.04,operating_expenses,Despesas/Receitas Operacionais,-49310,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.04,operating_expenses,Despesas/Receitas Operacionais,5071,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,164284,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,186876,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,160813,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.06,financial_result,Resultado Financeiro,-30755,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.06,financial_result,Resultado Financeiro,12922,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.06,financial_result,Resultado Financeiro,-8556,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,133529,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,199798,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,152257,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-13975,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-22719,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-25919,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,119554,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,177079,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,126338,R$ mil
+BrasilAgro,2020,2020,consolidado,22,3.11,net_income,Lucro/Prejuízo Consolidado do Período,119554,R$ mil
+BrasilAgro,2020,2019,consolidado,22,3.11,net_income,Lucro/Prejuízo Consolidado do Período,177079,R$ mil
+BrasilAgro,2020,2018,consolidado,22,3.11,net_income,Lucro/Prejuízo Consolidado do Período,126338,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1220669,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,705206,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,555400,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,662952,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,487568,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,357910,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,527348,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,160371,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,56718,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-729145,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-483813,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-319214,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.03,gross_profit,Resultado Bruto,491524,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.03,gross_profit,Resultado Bruto,221393,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.03,gross_profit,Resultado Bruto,236186,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-97405,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-57109,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-49310,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,394119,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,164284,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,186876,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.06,financial_result,Resultado Financeiro,-95988,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.06,financial_result,Resultado Financeiro,-30755,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.06,financial_result,Resultado Financeiro,12922,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,298131,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,133529,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,199798,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,19515,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-13975,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-22719,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,317646,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,119554,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,177079,R$ mil
+BrasilAgro,2021,2021,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,317646,R$ mil
+BrasilAgro,2021,2020,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,119554,R$ mil
+BrasilAgro,2021,2019,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,177079,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1918613,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1220669,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,705206,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,1168137,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,662952,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,487568,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,549764,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,527348,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,160371,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1142688,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-729145,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-483813,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.03,gross_profit,Resultado Bruto,775925,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.03,gross_profit,Resultado Bruto,491524,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.03,gross_profit,Resultado Bruto,221393,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-85748,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-97405,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-57109,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,690177,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,394119,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,164284,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.06,financial_result,Resultado Financeiro,-52860,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.06,financial_result,Resultado Financeiro,-95988,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.06,financial_result,Resultado Financeiro,-30755,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,637317,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,298131,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,133529,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-117217,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,19515,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-13975,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,520100,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,317646,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,119554,R$ mil
+BrasilAgro,2022,2022,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,520100,R$ mil
+BrasilAgro,2022,2021,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,317646,R$ mil
+BrasilAgro,2022,2020,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,119554,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1279967,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1918613,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1220669,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,903372,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,1168137,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,662952,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,78238,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,549764,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,527348,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-886225,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1142688,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-729145,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.03,gross_profit,Resultado Bruto,393742,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.03,gross_profit,Resultado Bruto,775925,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.03,gross_profit,Resultado Bruto,491524,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-117919,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-85748,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-97405,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,275823,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,690177,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,394119,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.06,financial_result,Resultado Financeiro,5886,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.06,financial_result,Resultado Financeiro,-52860,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.06,financial_result,Resultado Financeiro,-95988,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,281709,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,637317,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,298131,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-13173,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-117217,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,19515,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,268536,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,520100,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,317646,R$ mil
+BrasilAgro,2023,2023,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,268536,R$ mil
+BrasilAgro,2023,2022,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,520100,R$ mil
+BrasilAgro,2023,2021,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,317646,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1058909,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1279967,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1918613,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,771126,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,903372,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,1168137,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,40499,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,78238,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,549764,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-747019,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-886225,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1142688,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.03,gross_profit,Resultado Bruto,311890,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.03,gross_profit,Resultado Bruto,393742,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.03,gross_profit,Resultado Bruto,775925,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-126083,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-117919,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-85748,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,185807,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,275823,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,690177,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.06,financial_result,Resultado Financeiro,5708,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.06,financial_result,Resultado Financeiro,5886,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.06,financial_result,Resultado Financeiro,-52860,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,191515,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,281709,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,637317,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,35352,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-13173,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-117217,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,226867,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,268536,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,520100,R$ mil
+BrasilAgro,2024,2024,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,226867,R$ mil
+BrasilAgro,2024,2023,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,268536,R$ mil
+BrasilAgro,2024,2022,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,520100,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1172131,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1058909,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1279967,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,877443,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,771126,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.01.01,revenue_detail_or_net,Receita Líquida,903372,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,122671,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,40499,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.01.02,biological_assets_or_fair_value,Movimentação de valor justo de ativos biológicos e produtos agrícolas,78238,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-833910,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-747019,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-886225,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.03,gross_profit,Resultado Bruto,338221,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.03,gross_profit,Resultado Bruto,311890,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.03,gross_profit,Resultado Bruto,393742,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-133177,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-126083,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.04,operating_expenses,Despesas/Receitas Operacionais,-117919,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,205044,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,185807,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,275823,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.06,financial_result,Resultado Financeiro,-80396,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.06,financial_result,Resultado Financeiro,5708,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.06,financial_result,Resultado Financeiro,5886,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,124648,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,191515,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,281709,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,13371,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,35352,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-13173,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,138019,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,226867,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,268536,R$ mil
+BrasilAgro,2025,2025,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,138019,R$ mil
+BrasilAgro,2025,2024,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,226867,R$ mil
+BrasilAgro,2025,2023,consolidado,21,3.11,net_income,Lucro/Prejuízo Consolidado do Período,268536,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1771465,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1538169,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.03,gross_profit,Resultado Bruto,233296,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.03,gross_profit,Resultado Bruto,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.03,gross_profit,Resultado Bruto,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-46760,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,186536,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.06,financial_result,Resultado Financeiro,5509,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.06,financial_result,Resultado Financeiro,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.06,financial_result,Resultado Financeiro,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,192045,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-16753,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,175292,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,0,R$ mil
+Boa Safra Sementes,2022,2022,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,175292,R$ mil
+Boa Safra Sementes,2022,2021,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,0,R$ mil
+Boa Safra Sementes,2022,2020,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2078749,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1771465,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1770842,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1538169,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.03,gross_profit,Resultado Bruto,307907,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.03,gross_profit,Resultado Bruto,233296,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.03,gross_profit,Resultado Bruto,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.04,operating_expenses,Despesas/Receitas Operacionais,-54396,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.04,operating_expenses,Despesas/Receitas Operacionais,-46760,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.04,operating_expenses,Despesas/Receitas Operacionais,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,253511,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,186536,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.06,financial_result,Resultado Financeiro,984,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.06,financial_result,Resultado Financeiro,5509,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.06,financial_result,Resultado Financeiro,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,254495,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,192045,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,90973,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-16753,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,345468,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,175292,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,0,R$ mil
+Boa Safra Sementes,2023,2023,consolidado,19,3.11,net_income,Lucro/Prejuízo Consolidado do Período,344952,R$ mil
+Boa Safra Sementes,2023,2022,consolidado,19,3.11,net_income,Lucro/Prejuízo Consolidado do Período,175292,R$ mil
+Boa Safra Sementes,2023,2021,consolidado,19,3.11,net_income,Lucro/Prejuízo Consolidado do Período,0,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1841052,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2078749,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1771465,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1617430,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1770842,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1538169,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.03,gross_profit,Resultado Bruto,223622,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.03,gross_profit,Resultado Bruto,307907,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.03,gross_profit,Resultado Bruto,233296,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.04,operating_expenses,Despesas/Receitas Operacionais,-78503,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.04,operating_expenses,Despesas/Receitas Operacionais,-54396,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.04,operating_expenses,Despesas/Receitas Operacionais,-46760,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,145119,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,253511,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,186536,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.06,financial_result,Resultado Financeiro,30352,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.06,financial_result,Resultado Financeiro,984,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.06,financial_result,Resultado Financeiro,5509,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,175471,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,254495,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,192045,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-14965,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,90973,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-16753,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,160506,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,345468,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,175292,R$ mil
+Boa Safra Sementes,2024,2024,consolidado,20,3.11,net_income,Lucro/Prejuízo Consolidado do Período,160508,R$ mil
+Boa Safra Sementes,2024,2023,consolidado,20,3.11,net_income,Lucro/Prejuízo Consolidado do Período,344952,R$ mil
+Boa Safra Sementes,2024,2022,consolidado,20,3.11,net_income,Lucro/Prejuízo Consolidado do Período,175292,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2622416,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,1841052,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2078749,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2352554,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1599305,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1770842,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.03,gross_profit,Resultado Bruto,269862,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.03,gross_profit,Resultado Bruto,241747,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.03,gross_profit,Resultado Bruto,307907,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.04,operating_expenses,Despesas/Receitas Operacionais,-177581,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.04,operating_expenses,Despesas/Receitas Operacionais,-96628,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.04,operating_expenses,Despesas/Receitas Operacionais,-54396,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,92281,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,145119,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,253511,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.06,financial_result,Resultado Financeiro,-17897,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.06,financial_result,Resultado Financeiro,30352,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.06,financial_result,Resultado Financeiro,984,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,74384,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,175471,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,254495,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,28012,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-14965,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,90973,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,102396,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,160506,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,345468,R$ mil
+Boa Safra Sementes,2025,2025,consolidado,20,3.11,net_income,Lucro/Prejuízo Consolidado do Período,101130,R$ mil
+Boa Safra Sementes,2025,2024,consolidado,20,3.11,net_income,Lucro/Prejuízo Consolidado do Período,160508,R$ mil
+Boa Safra Sementes,2025,2023,consolidado,20,3.11,net_income,Lucro/Prejuízo Consolidado do Período,344952,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9545,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,5216,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,44730,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6754,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-8810,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-49154,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.03,gross_profit,Resultado Bruto,2791,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.03,gross_profit,Resultado Bruto,-3594,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.03,gross_profit,Resultado Bruto,-4424,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-4868,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-7785,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-17257,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-2077,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-11379,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-21681,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.06,financial_result,Resultado Financeiro,2334,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.06,financial_result,Resultado Financeiro,-30,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.06,financial_result,Resultado Financeiro,1020,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,257,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-11409,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-20661,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,340,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,3904,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,610,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,597,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,-7505,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,-20051,R$ mil
+Pomifrutas,2019,2019,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,597,R$ mil
+Pomifrutas,2019,2018,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,-7505,R$ mil
+Pomifrutas,2019,2017,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,-20051,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,12742,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9545,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,5216,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6927,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6754,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-8810,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.03,gross_profit,Resultado Bruto,5815,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.03,gross_profit,Resultado Bruto,2791,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.03,gross_profit,Resultado Bruto,-3594,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.04,operating_expenses,Despesas/Receitas Operacionais,-4505,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.04,operating_expenses,Despesas/Receitas Operacionais,-4868,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.04,operating_expenses,Despesas/Receitas Operacionais,-7785,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1310,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-2077,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-11379,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.06,financial_result,Resultado Financeiro,488,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.06,financial_result,Resultado Financeiro,2334,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.06,financial_result,Resultado Financeiro,-30,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1798,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,257,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-11409,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,361,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,340,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,3904,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,2159,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,597,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,-7505,R$ mil
+Pomifrutas,2020,2020,consolidado,19,3.11,net_income,Lucro/Prejuízo Consolidado do Período,2159,R$ mil
+Pomifrutas,2020,2019,consolidado,19,3.11,net_income,Lucro/Prejuízo Consolidado do Período,597,R$ mil
+Pomifrutas,2020,2018,consolidado,19,3.11,net_income,Lucro/Prejuízo Consolidado do Período,-7505,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,15696,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,12742,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9545,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-12422,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6927,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6754,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.03,gross_profit,Resultado Bruto,3274,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.03,gross_profit,Resultado Bruto,5815,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.03,gross_profit,Resultado Bruto,2791,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.04,operating_expenses,Despesas/Receitas Operacionais,-3840,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.04,operating_expenses,Despesas/Receitas Operacionais,-4505,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.04,operating_expenses,Despesas/Receitas Operacionais,-4868,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-566,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1310,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-2077,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.06,financial_result,Resultado Financeiro,546,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.06,financial_result,Resultado Financeiro,488,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.06,financial_result,Resultado Financeiro,2334,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-20,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1798,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,257,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,308,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,361,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,340,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,288,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,2159,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,597,R$ mil
+Pomifrutas,2021,2021,consolidado,18,3.11,net_income,Lucro/Prejuízo Consolidado do Período,288,R$ mil
+Pomifrutas,2021,2020,consolidado,18,3.11,net_income,Lucro/Prejuízo Consolidado do Período,2159,R$ mil
+Pomifrutas,2021,2019,consolidado,18,3.11,net_income,Lucro/Prejuízo Consolidado do Período,597,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,5713,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,15696,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,12742,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-5329,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-12422,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6927,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.03,gross_profit,Resultado Bruto,384,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.03,gross_profit,Resultado Bruto,3274,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.03,gross_profit,Resultado Bruto,5815,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-5358,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-3840,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.04,operating_expenses,Despesas/Receitas Operacionais,-4505,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-4974,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-566,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1310,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.06,financial_result,Resultado Financeiro,-442,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.06,financial_result,Resultado Financeiro,546,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.06,financial_result,Resultado Financeiro,488,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-5416,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-20,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1798,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,216,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,308,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,361,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,-5200,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,288,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,2159,R$ mil
+Pomifrutas,2022,2022,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,-5200,R$ mil
+Pomifrutas,2022,2021,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,288,R$ mil
+Pomifrutas,2022,2020,consolidado,17,3.11,net_income,Lucro/Prejuízo Consolidado do Período,2159,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,7531,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,5713,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,15696,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6283,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-5329,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-12422,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.03,gross_profit,Resultado Bruto,1248,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.03,gross_profit,Resultado Bruto,384,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.03,gross_profit,Resultado Bruto,3274,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.04,operating_expenses,Despesas/Receitas Operacionais,-2485,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.04,operating_expenses,Despesas/Receitas Operacionais,-5358,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.04,operating_expenses,Despesas/Receitas Operacionais,-3840,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-1237,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-4974,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,-566,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.06,financial_result,Resultado Financeiro,-4416,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.06,financial_result,Resultado Financeiro,-442,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.06,financial_result,Resultado Financeiro,546,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-5653,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-5416,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,-20,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,209,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,216,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,308,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,-5444,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,-5200,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,288,R$ mil
+Pomifrutas,2023,2023,consolidado,18,3.11,net_income,Lucro/Prejuízo Consolidado do Período,-5444,R$ mil
+Pomifrutas,2023,2022,consolidado,18,3.11,net_income,Lucro/Prejuízo Consolidado do Período,-5200,R$ mil
+Pomifrutas,2023,2021,consolidado,18,3.11,net_income,Lucro/Prejuízo Consolidado do Período,288,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,3040656,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2823468,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2219901,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,2535905,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,2099177,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,1858054,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,504751,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,724291,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,361847,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2257472,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1977510,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1542605,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.03,gross_profit,Resultado Bruto,783184,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.03,gross_profit,Resultado Bruto,845958,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.03,gross_profit,Resultado Bruto,677296,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.04,operating_expenses,Despesas/Receitas Operacionais,-224472,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.04,operating_expenses,Despesas/Receitas Operacionais,-188201,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.04,operating_expenses,Despesas/Receitas Operacionais,-83843,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,558712,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,657757,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,593453,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.06,financial_result,Resultado Financeiro,-144050,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.06,financial_result,Resultado Financeiro,-72676,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.06,financial_result,Resultado Financeiro,-92463,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,414662,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,585081,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,500990,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-99621,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-178580,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-131728,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,315041,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,406501,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,369262,R$ mil
+SLC Agrícola,2019,2019,consolidado,25,3.11,net_income,Lucro/Prejuízo Consolidado do Período,315041,R$ mil
+SLC Agrícola,2019,2018,consolidado,25,3.11,net_income,Lucro/Prejuízo Consolidado do Período,406501,R$ mil
+SLC Agrícola,2019,2017,consolidado,25,3.11,net_income,Lucro/Prejuízo Consolidado do Período,369262,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,3873081,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,3040656,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,2823468,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,3097547,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,2535905,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,2099177,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,775534,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,504751,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,724291,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2802782,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2257472,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-1977510,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.03,gross_profit,Resultado Bruto,1070299,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.03,gross_profit,Resultado Bruto,783184,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.03,gross_profit,Resultado Bruto,845958,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-289369,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-224472,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-188201,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,780930,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,558712,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,657757,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.06,financial_result,Resultado Financeiro,-91751,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.06,financial_result,Resultado Financeiro,-144050,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.06,financial_result,Resultado Financeiro,-72676,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,689179,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,414662,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,585081,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-178231,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-99621,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-178580,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,510948,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,315041,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,406501,R$ mil
+SLC Agrícola,2020,2020,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,510948,R$ mil
+SLC Agrícola,2020,2019,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,315041,R$ mil
+SLC Agrícola,2020,2018,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,406501,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,6324369,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,3873081,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,3040656,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,4363210,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,3097547,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,2535905,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,1961159,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,775534,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,504751,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-4076725,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2802782,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2257472,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.03,gross_profit,Resultado Bruto,2247644,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.03,gross_profit,Resultado Bruto,1070299,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.03,gross_profit,Resultado Bruto,783184,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.04,operating_expenses,Despesas/Receitas Operacionais,-334277,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.04,operating_expenses,Despesas/Receitas Operacionais,-289369,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.04,operating_expenses,Despesas/Receitas Operacionais,-224472,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1913367,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,780930,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,558712,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.06,financial_result,Resultado Financeiro,-352557,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.06,financial_result,Resultado Financeiro,-91751,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.06,financial_result,Resultado Financeiro,-144050,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1560810,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,689179,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,414662,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-430051,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-178231,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-99621,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,1130759,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,510948,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,315041,R$ mil
+SLC Agrícola,2021,2021,consolidado,23,3.11,net_income,Lucro/Prejuízo Consolidado do Período,1130759,R$ mil
+SLC Agrícola,2021,2020,consolidado,23,3.11,net_income,Lucro/Prejuízo Consolidado do Período,510948,R$ mil
+SLC Agrícola,2021,2019,consolidado,23,3.11,net_income,Lucro/Prejuízo Consolidado do Período,315041,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9589710,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,6324369,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,3873081,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,7373034,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,4363210,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,3097547,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,2216676,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,1961159,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.01.02,biological_assets_or_fair_value,Ativos Biológicos,775534,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6458411,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-4076725,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-2802782,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.03,gross_profit,Resultado Bruto,3131299,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.03,gross_profit,Resultado Bruto,2247644,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.03,gross_profit,Resultado Bruto,1070299,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-626006,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-334277,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-289369,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,2505293,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1913367,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,780930,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.06,financial_result,Resultado Financeiro,-699468,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.06,financial_result,Resultado Financeiro,-352557,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.06,financial_result,Resultado Financeiro,-91751,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1805825,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1560810,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,689179,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-469092,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-430051,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-178231,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,1336733,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,1130759,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,510948,R$ mil
+SLC Agrícola,2022,2022,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,1336733,R$ mil
+SLC Agrícola,2022,2021,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,1130759,R$ mil
+SLC Agrícola,2022,2020,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,510948,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9122124,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9518344,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,6324369,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,7230583,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,7373034,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,4363210,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos,1891541,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos,2145310,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos,1961159,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6501430,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6387045,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-4075333,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.03,gross_profit,Resultado Bruto,2620694,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.03,gross_profit,Resultado Bruto,3131299,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.03,gross_profit,Resultado Bruto,2249036,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-685513,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-626006,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-334277,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1935181,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,2505293,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1914759,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.06,financial_result,Resultado Financeiro,-711276,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.06,financial_result,Resultado Financeiro,-699468,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.06,financial_result,Resultado Financeiro,-352557,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1223905,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1805825,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1562202,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-285925,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-469092,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-430051,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,937980,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,1336733,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,1132151,R$ mil
+SLC Agrícola,2023,2023,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,937980,R$ mil
+SLC Agrícola,2023,2022,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,1336733,R$ mil
+SLC Agrícola,2023,2021,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,1132151,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,7803627,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9122124,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9518344,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,6915764,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,7230583,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,7373034,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos e do valor realizável líquido dos produtos agrícolas,887863,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos e do valor realizável líquido dos produtos agrícolas,1891541,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos e do valor realizável líquido dos produtos agrícolas,2145310,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-5495901,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6501430,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6387045,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.03,gross_profit,Resultado Bruto,2307726,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.03,gross_profit,Resultado Bruto,2620694,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.03,gross_profit,Resultado Bruto,3131299,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-794577,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-685513,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-626006,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1513149,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1935181,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,2505293,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.06,financial_result,Resultado Financeiro,-998933,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.06,financial_result,Resultado Financeiro,-711276,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.06,financial_result,Resultado Financeiro,-699468,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,514216,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1223905,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1805825,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-32493,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-285925,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-469092,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,481723,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,937980,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,1336733,R$ mil
+SLC Agrícola,2024,2024,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,481723,R$ mil
+SLC Agrícola,2024,2023,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,937980,R$ mil
+SLC Agrícola,2024,2022,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,1336733,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9759214,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,7803627,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.01,revenue_total,Receita de Venda de Bens e/ou Serviços,9122124,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,8553147,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,6915764,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.01.01,revenue_detail_or_net,Receita Operacional dos Produtos,7230583,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos e do valor realizável líquido dos produtos agrícolas,1206067,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos e do valor realizável líquido dos produtos agrícolas,887863,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.01.02,biological_assets_or_fair_value,Variação do valor justo dos ativos biológicos e do valor realizável líquido dos produtos agrícolas,1891541,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6830285,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-5495901,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.02,cost_goods_services,Custo dos Bens e/ou Serviços Vendidos,-6501430,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.03,gross_profit,Resultado Bruto,2928929,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.03,gross_profit,Resultado Bruto,2307726,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.03,gross_profit,Resultado Bruto,2620694,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-1116387,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-794577,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.04,operating_expenses,Despesas/Receitas Operacionais,-685513,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1812542,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1513149,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.05,operating_income,Resultado Antes do Resultado Financeiro e dos Tributos,1935181,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.06,financial_result,Resultado Financeiro,-1098861,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.06,financial_result,Resultado Financeiro,-998933,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.06,financial_result,Resultado Financeiro,-711276,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,713681,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,514216,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.07,pre_tax_income,Resultado Antes dos Tributos sobre o Lucro,1223905,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-148468,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-32493,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.08,income_taxes,Imposto de Renda e Contribuição Social sobre o Lucro,-285925,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,565213,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,481723,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.09,net_income_continued,Resultado Líquido das Operações Continuadas,937980,R$ mil
+SLC Agrícola,2025,2025,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,565213,R$ mil
+SLC Agrícola,2025,2024,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,481723,R$ mil
+SLC Agrícola,2025,2023,consolidado,24,3.11,net_income,Lucro/Prejuízo Consolidado do Período,937980,R$ mil
+

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>AgroTech</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style-header.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style-at.css') }}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="menu-lateral">
+        <div>
+            <div class="logo">
+                <img src="{{ url_for('static', filename='imagens/logo.png') }}" id="logo" alt="AgroTech">
+            </div>
+            <div class="txt-logo"><p>AgroTech</p></div>
+        </div>
+        <div id="btn-expand"><i class="bi bi-list"></i></div>
+        <div class="menu">
+            <div class="iten-menu">
+                <form action="/agrotech">
+                    <button type="submit" class="btn btn-success btn-menu active" title="Chat" aria-label="Ir para o chat">
+                        <div><div class="icon"><i class="bi bi-chat-dots"></i></div><div class="txt-button"><p>Chat</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/guia">
+                    <button type="submit" class="btn btn-success btn-menu" title="Documentos" aria-label="Ver documentos utilizados">
+                        <div><div class="icon"><i class="bi bi-file-earmark-spreadsheet"></i></div><div class="txt-button"><p>Documentos</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/sobre">
+                    <button type="submit" class="btn btn-success btn-menu" title="Sobre" aria-label="Entender o projeto">
+                        <div><div class="icon"><i class="bi bi-info-circle"></i></div><div class="txt-button"><p>Sobre</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/perfil">
+                    <button type="submit" class="btn btn-success btn-menu" title="Historico" aria-label="Ver historico">
+                        <div><div class="icon"><i class="bi bi-clock-history"></i></div><div class="txt-button"><p>Histórico</p></div></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content">
+        <section class="product-shell">
+            <header class="workspace-header">
+                <div>
+                    <p class="eyebrow">AgroTech Finance</p>
+                    <h1>Chat contábil e visualização de DREs em um só lugar.</h1>
+                </div>
+                <div class="workspace-tabs" role="tablist" aria-label="Areas do AgroTech">
+                    <button type="button" class="workspace-tab active" data-view="chat-view" role="tab" aria-selected="true" aria-controls="chat-view">
+                        <i class="bi bi-chat-dots"></i>
+                        <span>Chat</span>
+                        <small>Conversa</small>
+                    </button>
+                    <button type="button" class="workspace-tab" data-view="dashboard-view" role="tab" aria-selected="false" aria-controls="dashboard-view">
+                        <i class="bi bi-bar-chart-line"></i>
+                        <span>Dashboard</span>
+                        <small>Gráficos</small>
+                    </button>
+                    <button type="button" class="workspace-tab" data-view="history-view" role="tab" aria-selected="false" aria-controls="history-view">
+                        <i class="bi bi-clock-history"></i>
+                        <span>Histórico</span>
+                        <small>Respostas</small>
+                    </button>
+                </div>
+            </header>
+
+            <section class="workspace-view active" id="chat-view" role="tabpanel">
+                <div class="chat-shell">
+                    <div class="chat-intro removed-intro" hidden>
+                        <div>
+                            <p>Pergunte sobre receitas, custos, margens, resultados e pontos de atenção das DREs. As visualizações ficam na aba Dashboard.</p>
+                        </div>
+                        <div class="quick-prompts" aria-label="Perguntas rapidas">
+                            <button type="button" class="quick-question">Compare a receita da BrasilAgro entre 2021 e 2022.</button>
+                            <button type="button" class="quick-question">Mostre fontes sobre lucro líquido em 2022.</button>
+                            <button type="button" class="quick-question">O que a Pomifrutas deveria investigar?</button>
+                        </div>
+                    </div>
+
+                    <div class="chat-box" id="chat-box" aria-live="polite"></div>
+
+                    <div class="prompt">
+                        <span class="txt">
+                            <textarea class="send-txt" rows="3"
+                                placeholder="Digite uma pergunta contábil ou financeira..."
+                                id="message-input"></textarea>
+                        </span>
+                        <span class="btn">
+                            <button type="submit" onclick="sendMessage()" class="btn btn-primary send-btn"
+                                id="send-btn" title="Enviar">
+                                <i class="bi bi-send"></i>
+                            </button>
+                        </span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="workspace-view" id="dashboard-view" role="tabpanel" hidden>
+                <div class="dashboard-shell">
+                    <div class="dashboard-hero">
+                        <div>
+                            <p class="eyebrow">Dashboard de DREs</p>
+                            <h2>Indicadores padrão e gráficos sob demanda</h2>
+                            <p id="dashboard-filter-summary">Carregando dados estruturados das DREs.</p>
+                        </div>
+                        <span class="data-badge">Dados reais das DREs</span>
+                    </div>
+
+                    <div class="dashboard-filter-bar">
+                        <label>
+                            <span>Empresa</span>
+                            <select id="dashboard-company" class="form-select">
+                                <option value="all">Todas</option>
+                                {% for company in companies %}
+                                <option value="{{ company.name }}">{{ company.name }}</option>
+                                {% endfor %}
+                            </select>
+                        </label>
+                        <label>
+                                <span>Período inicial</span>
+                            <select id="dashboard-year-start" class="form-select">
+                                <option value="2019">2019</option>
+                                <option value="2020">2020</option>
+                                <option value="2021">2021</option>
+                                <option value="2022">2022</option>
+                                <option value="2023">2023</option>
+                                <option value="2024">2024</option>
+                                <option value="2025">2025</option>
+                            </select>
+                        </label>
+                        <label>
+                                <span>Período final</span>
+                            <select id="dashboard-year-end" class="form-select">
+                                <option value="2019">2019</option>
+                                <option value="2020">2020</option>
+                                <option value="2021">2021</option>
+                                <option value="2022">2022</option>
+                                <option value="2023">2023</option>
+                                <option value="2024">2024</option>
+                                <option value="2025" selected>2025</option>
+                            </select>
+                        </label>
+                        <label>
+                            <span>Documento</span>
+                            <select id="dashboard-document" class="form-select">
+                                <option value="all">Todas as DREs</option>
+                                {% for document in documents %}
+                                {% if document.document_type == "financial_primary" %}
+                                <option value="{{ document.id }}">{{ document.title }}</option>
+                                {% endif %}
+                                {% endfor %}
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="dashboard-summary">
+                        <article class="summary-card">
+                            <span>Documentos</span>
+                            <strong id="summary-documents">0</strong>
+                            <small>DREs estruturadas filtradas</small>
+                        </article>
+                        <article class="summary-card">
+                            <span>Empresas</span>
+                            <strong id="summary-companies">{{ companies|length }}</strong>
+                            <small>Companhias no recorte</small>
+                        </article>
+                        <article class="summary-card">
+                            <span>Período base</span>
+                            <strong id="summary-period">2019-2025</strong>
+                            <small>Anos considerados</small>
+                        </article>
+                        <article class="summary-card">
+                            <span>Fonte dos dados</span>
+                            <strong>DREs</strong>
+                            <small>Linhas estruturadas ingeridas</small>
+                        </article>
+                    </div>
+                    <p class="dashboard-note">Indicadores calculados a partir das DREs estruturadas ingeridas no projeto.</p>
+
+                    <div class="chart-grid" id="default-chart-grid">
+                        <article class="chart-card">
+                            <div class="chart-card-header">
+                                <div>
+                                    <h2>Receita líquida x lucro líquido</h2>
+                                    <p>Valores em R$ mil, conforme DRE estruturada.</p>
+                                </div>
+                                <span class="chart-chip">R$ mil</span>
+                            </div>
+                            <div class="chart-canvas-frame">
+                                <canvas id="chart-revenue-profit"></canvas>
+                            </div>
+                        </article>
+                        <article class="chart-card">
+                            <div class="chart-card-header">
+                                <div>
+                                    <h2>Margem líquida</h2>
+                                    <p>Lucro líquido dividido pela receita líquida.</p>
+                                </div>
+                                <span class="chart-chip">%</span>
+                            </div>
+                            <div class="chart-canvas-frame">
+                                <canvas id="chart-margin"></canvas>
+                            </div>
+                        </article>
+                        <article class="chart-card wide">
+                            <div class="chart-card-header">
+                                <div>
+                                    <h2>Composição de custos e despesas</h2>
+                                    <p>Valores absolutos em R$ mil extraídos das linhas da DRE.</p>
+                                </div>
+                                <span class="chart-chip">R$ mil</span>
+                            </div>
+                            <div class="chart-canvas-frame compact">
+                                <canvas id="chart-expenses"></canvas>
+                            </div>
+                        </article>
+                    </div>
+
+                    <section class="generated-chart-panel">
+                        <div class="generated-chart-prompt">
+                            <div>
+                                <h2>Gerar gráfico com IA</h2>
+                                <p>Descreva o recorte desejado. O gráfico usa apenas os dados estruturados já ingeridos das DREs e não altera o chat.</p>
+                            </div>
+                            <div class="chart-prompt-row">
+                                <input type="text" class="form-control" id="chart-prompt-input"
+                                    placeholder="Ex.: compare receita líquida e lucro líquido entre 2022 e 2023.">
+                                <button type="button" class="btn btn-primary" id="generate-chart-btn">
+                                    <i class="bi bi-magic"></i>
+                                    <span>Gerar</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="loading-state" id="chart-loading-state" hidden>
+                            <div class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></div>
+                            <span>Montando gráfico com dados das DREs...</span>
+                        </div>
+
+                        <div class="empty-state" id="generated-empty-state">
+                            <i class="bi bi-magic"></i>
+                            <h3>Nenhum gráfico gerado ainda.</h3>
+                            <p>Use o campo acima para criar uma visualização específica sem alterar o chat.</p>
+                        </div>
+
+                        <div class="chart-grid generated" id="generated-chart-grid"></div>
+                    </section>
+                </div>
+            </section>
+
+            <section class="workspace-view" id="history-view" role="tabpanel" hidden>
+                <div class="history-shell">
+                    <div class="history-panel">
+                        <div class="history-panel-header">
+                            <div>
+                                <p class="eyebrow">Histórico</p>
+                                <h2>Perguntas e respostas anteriores</h2>
+                                <p>As interações ficam no PostgreSQL quando disponível e em JSON local como fallback de desenvolvimento.</p>
+                            </div>
+                            <button type="button" class="btn btn-outline-secondary" id="refresh-history-btn">
+                                <i class="bi bi-arrow-clockwise"></i>
+                                <span>Atualizar</span>
+                            </button>
+                        </div>
+                        <div class="history-layout">
+                            <div class="history-list" id="history-list" aria-label="Perguntas anteriores">
+                                <div class="empty-state compact">
+                                    <i class="bi bi-clock-history"></i>
+                                    <h3>Carregando histórico.</h3>
+                                </div>
+                            </div>
+                            <article class="history-detail" id="history-detail">
+                                <div class="empty-state compact">
+                                    <i class="bi bi-chat-square-text"></i>
+                                    <h3>Selecione uma pergunta.</h3>
+                                    <p>A resposta, fontes e métricas aparecem aqui.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script src="{{ url_for('static', filename='javascript/js-agt.js') }}"></script>
+    <script src="{{ url_for('static', filename='javascript/js-header.js') }}"></script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+# Checklist Nivel 2 AgroTech
+
+- [x] MVP Nivel 1 segue funcionando.
+- [x] Documentos contextuais curados foram adicionados em `data/context`.
+- [x] Taxonomia documental criada em `docs/document_taxonomy.md`.
+- [x] DREs classificadas como `financial_primary`.
+- [x] Documentos contextuais ingeridos como `sector_context`, `economic_context` e `business_guide`.
+- [x] Roteador de perguntas implementado.
+- [x] Parser estruturado de DRE implementado.
+- [x] Tabela `dre_lines` criada para conta, valor, periodo, base, unidade e pagina.
+- [x] Calculos deterministico em Python para margem, analise horizontal, analise vertical e comparacoes.
+- [x] LLM orientado a nao calcular percentuais financeiros sozinho.
+- [x] Recuperacao por tipo de fonte implementada no pgvector.
+- [x] Recomendacoes usam DREs e contexto complementar.
+- [x] Perguntas de investimento e fora do escopo sao recusadas.
+- [x] Metricas basicas calculadas por resposta.
+- [x] Latencia da resposta registrada em `metrics.latency_ms`.
+- [x] Dataset inicial de avaliacao criado.
+- [x] Script de avaliacao gera `docs/evaluation_report.md`.
+- [x] Historico de perguntas e respostas usa PostgreSQL quando disponivel.
+- [x] Feedback simples do usuario implementado.
+- [x] Interface mostra fontes, trechos, categoria e metricas.
+- [x] Interface possui filtros por empresa, ano e perfil de fonte.
+- [x] Respostas foram melhoradas para separar evidencias, contexto, hipoteses e limitacoes.
+- [x] Auditoria documentada em `docs/auditoria_nivel_2.md`.
+- [x] Pagina "Sobre" adicionada.
+- [x] README reorganizado para portfolio.

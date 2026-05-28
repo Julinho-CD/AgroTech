@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>AgroTech | Sobre</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style-header.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style-at.css') }}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="menu-lateral">
+        <div>
+            <div class="logo">
+                <img src="{{ url_for('static', filename='imagens/logo.png') }}" id="logo" alt="AgroTech">
+            </div>
+            <div class="txt-logo"><p>AgroTech</p></div>
+        </div>
+        <div id="btn-expand"><i class="bi bi-list"></i></div>
+        <div class="menu">
+            <div class="iten-menu">
+                <form action="/agrotech">
+                    <button type="submit" class="btn btn-success btn-menu" title="Chat">
+                        <div><div class="icon"><i class="bi bi-chat-dots"></i></div><div class="txt-button"><p>Chat</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/guia">
+                    <button type="submit" class="btn btn-success btn-menu" title="Documentos">
+                        <div><div class="icon"><i class="bi bi-file-earmark-spreadsheet"></i></div><div class="txt-button"><p>Documentos</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/sobre">
+                    <button type="submit" class="btn btn-success btn-menu active" title="Sobre">
+                        <div><div class="icon"><i class="bi bi-info-circle"></i></div><div class="txt-button"><p>Sobre</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/perfil">
+                    <button type="submit" class="btn btn-success btn-menu" title="Historico">
+                        <div><div class="icon"><i class="bi bi-clock-history"></i></div><div class="txt-button"><p>Historico</p></div></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content about-page">
+        <section class="context-panel">
+            <div class="panel-block">
+                <h1>AgroTech</h1>
+                <p>Plataforma experimental de análise financeira com RAG para consulta de DREs de empresas do agronegócio.</p>
+            </div>
+            <div class="panel-block">
+                <h2>Empresas escolhidas</h2>
+                <p>BrasilAgro e Pomifrutas foram escolhidas por terem DREs públicas disponíveis entre 2020 e 2022 e por representarem realidades diferentes dentro do agronegócio. Isso permite demonstrar perguntas factuais, comparações por ano e análises cautelosas com contexto setorial.</p>
+            </div>
+            <div class="panel-block">
+                <h2>Arquitetura</h2>
+                <p>PDFs e documentos curados viram chunks, embeddings e buscas no PostgreSQL + pgvector. O roteador classifica a pergunta, escolhe fontes e monta respostas com evidências financeiras, contexto usado e limitações.</p>
+            </div>
+            <div class="panel-block">
+                <h2>Stack</h2>
+                <div class="pill-list">
+                    <span class="info-pill">Python</span>
+                    <span class="info-pill">Flask</span>
+                    <span class="info-pill">PostgreSQL</span>
+                    <span class="info-pill">pgvector</span>
+                    <span class="info-pill">PyMuPDF</span>
+                    <span class="info-pill">Ollama opcional</span>
+                </div>
+            </div>
+            <div class="panel-block">
+                <h2>Limites</h2>
+                <p>As respostas não são recomendação de investimento. Contextos econômicos e guias ajudam a interpretar, mas fatos sobre empresas devem ser confirmados nas DREs e nas fontes exibidas.</p>
+            </div>
+            <div class="panel-block">
+                <a class="btn btn-success" href="/agrotech">Voltar ao chat</a>
+                <a class="btn btn-outline-dark ms-2" href="/guia">Ver documentos</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='javascript/js-header.js') }}"></script>
+</body>
+
+</html>

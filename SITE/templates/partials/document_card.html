@@ -1,0 +1,19 @@
+<article class="dre-card">
+    <div>
+        <h3>{{ document.title }}</h3>
+        <p>
+            {{ document.company }}.
+            {% if document.year %}Ano {{ document.year }}.{% endif %}
+            Tipo: {{ document.document_type }}.
+            {{ document.chunks|default(0) }} chunks.
+        </p>
+    </div>
+    {% if document.file_path or document.path %}
+    <form action="/file_acervo" method="post" target="_blank">
+        <input type="hidden" name="document_id" value="{{ document.id }}">
+        <button type="submit" class="btn btn-outline-dark" title="Abrir documento">
+            <i class="bi bi-box-arrow-up-right"></i>
+        </button>
+    </form>
+    {% endif %}
+</article>

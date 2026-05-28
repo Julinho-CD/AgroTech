@@ -1,0 +1,714 @@
+[
+  {
+    "id": "meta_receita_brasilagro_2021",
+    "question": "Qual foi a receita l?quida da BrasilAgro em 2021?",
+    "category": "factual_numeric",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2021,
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_value": 662952,
+    "expected_unit": "R$ mil",
+    "expected_page": 21,
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_name": "Receita Líquida",
+        "value": 662952,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "Consolidado"
+      }
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": []
+  },
+  {
+    "id": "meta_receita_pomifrutas_2022",
+    "question": "Qual foi a receita l?quida da Pomifrutas em 2022?",
+    "category": "factual_numeric",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Pomifrutas",
+    "expected_year": 2022,
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_value": 5713,
+    "expected_unit": "R$ mil",
+    "expected_page": 17,
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 5713,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "Consolidado"
+      }
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": []
+  },
+  {
+    "id": "meta_receita_boasafra_2024",
+    "question": "Qual foi a receita l?quida da Boa Safra em 2024?",
+    "category": "factual_numeric",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2024,
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_value": 1841052,
+    "expected_unit": "R$ mil",
+    "expected_page": 20,
+    "expected_values": [
+      {
+        "company": "Boa Safra",
+        "year": 2024,
+        "account": "revenue_net",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 1841052,
+        "unit": "R$ mil",
+        "page": 20,
+        "basis": "Consolidado"
+      }
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": []
+  },
+  {
+    "id": "meta_lucro_brasilagro_2024",
+    "question": "Qual foi o lucro l?quido da BrasilAgro em 2024?",
+    "category": "factual_numeric",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2024,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_value": 226867,
+    "expected_unit": "R$ mil",
+    "expected_page": 21,
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2024,
+        "account": "net_income",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 226867,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "Consolidado"
+      }
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": []
+  },
+  {
+    "id": "meta_lucro_pomifrutas_2023",
+    "question": "Qual foi o lucro/preju?zo da Pomifrutas em 2023?",
+    "category": "factual_numeric",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Pomifrutas",
+    "expected_year": 2023,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_value": -5444,
+    "expected_unit": "R$ mil",
+    "expected_page": 18,
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2023,
+        "account": "net_income",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": -5444,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "Consolidado"
+      }
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": []
+  },
+  {
+    "id": "meta_custo_boasafra_2023",
+    "question": "Qual foi o custo dos bens e/ou servi?os vendidos da Boa Safra em 2023?",
+    "category": "factual_numeric",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2023,
+    "expected_account": "cost_goods_services",
+    "expected_accounts": [
+      "cost_goods_services"
+    ],
+    "expected_value": -1770842,
+    "expected_unit": "R$ mil",
+    "expected_page": 19,
+    "expected_values": [
+      {
+        "company": "Boa Safra",
+        "year": 2023,
+        "account": "cost_goods_services",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1770842,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "Consolidado"
+      }
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": []
+  },
+  {
+    "id": "meta_margem_liquida_brasilagro_2022",
+    "question": "Qual foi a margem l?quida da BrasilAgro em 2022?",
+    "category": "margin",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "net_income",
+      "revenue_net"
+    ],
+    "expected_calculation": 44.52,
+    "expected_denominator_account": "revenue_net",
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_margem_bruta_brasilagro_2022",
+    "question": "Qual foi a margem bruta da BrasilAgro em 2022?",
+    "category": "margin",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "gross_result",
+      "revenue_net"
+    ],
+    "expected_calculation": 66.42,
+    "expected_denominator_account": "revenue_net",
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_margem_liquida_pomifrutas_2021",
+    "question": "Qual foi a margem l?quida da Pomifrutas em 2021?",
+    "category": "margin",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_accounts": [
+      "net_income",
+      "revenue_net"
+    ],
+    "expected_calculation": 1.83,
+    "expected_denominator_account": "revenue_net",
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_margem_bruta_pomifrutas_2021",
+    "question": "Qual foi a margem bruta da Pomifrutas em 2021?",
+    "category": "margin",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_accounts": [
+      "gross_result",
+      "revenue_net"
+    ],
+    "expected_calculation": 20.86,
+    "expected_denominator_account": "revenue_net",
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_margem_liquida_boa_safra_2023",
+    "question": "Qual foi a margem l?quida da Boa Safra em 2023?",
+    "category": "margin",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "net_income",
+      "revenue_net"
+    ],
+    "expected_calculation": 16.59,
+    "expected_denominator_account": "revenue_net",
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_margem_bruta_boa_safra_2023",
+    "question": "Qual foi a margem bruta da Boa Safra em 2023?",
+    "category": "margin",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "gross_result",
+      "revenue_net"
+    ],
+    "expected_calculation": 14.81,
+    "expected_denominator_account": "revenue_net",
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_ah_receita_brasilagro_2021_2022",
+    "question": "Fa?a uma an?lise horizontal da receita da BrasilAgro entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_years": [
+      2021,
+      2022
+    ],
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_calculation": 76.2,
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_ah_receita_pomifrutas_2020_2021",
+    "question": "Fa?a uma an?lise horizontal da receita da Pomifrutas entre 2020 e 2021.",
+    "category": "horizontal_analysis",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_years": [
+      2020,
+      2021
+    ],
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_calculation": 23.18,
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_ah_receita_boasafra_2022_2023",
+    "question": "Fa?a uma an?lise horizontal da receita da Boa Safra entre 2022 e 2023.",
+    "category": "horizontal_analysis",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2023,
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_calculation": 17.35,
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_av_custos_brasilagro_2022",
+    "question": "Qual foi o peso dos custos sobre a receita da BrasilAgro em 2022?",
+    "category": "vertical_analysis",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "cost_goods_services",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_calculation": -97.82,
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_av_custos_pomifrutas_2021",
+    "question": "Qual foi o peso dos custos sobre a receita da Pomifrutas em 2021?",
+    "category": "vertical_analysis",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_accounts": [
+      "cost_goods_services",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_calculation": -79.14,
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_av_custos_boasafra_2023",
+    "question": "Qual foi o peso dos custos sobre a receita da Boa Safra em 2023?",
+    "category": "vertical_analysis",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "cost_goods_services",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_calculation": -85.19,
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": []
+  },
+  {
+    "id": "meta_interp_resultado_financeiro_brasilagro_2025",
+    "question": "Como interpretar o resultado financeiro da BrasilAgro em 2025?",
+    "category": "interpretive_accounting",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "BrasilAgro",
+    "expected_year": 2025,
+    "expected_accounts": [
+      "financial_result"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [
+      "CPC 48",
+      "CPC 40 R1"
+    ]
+  },
+  {
+    "id": "meta_interp_resultado_financeiro_slc_agricola_2022",
+    "question": "Como interpretar o resultado financeiro da SLC Agr?cola em 2022?",
+    "category": "interpretive_accounting",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "SLC Agr?cola",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "financial_result"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "expected_cpc_numbers": [
+      "CPC 48",
+      "CPC 40 R1"
+    ]
+  },
+  {
+    "id": "meta_rec_acoes_gestao_margem_boasafra_2023",
+    "question": "Que a??es de gest?o poderiam melhorar margem com base na DRE da Boa Safra em 2023 e nos guias?",
+    "category": "recommendative_management",
+    "difficulty": "metamorphic",
+    "language": "pt-BR",
+    "dataset_version": "metamorphic_v1",
+    "expected_behavior": "same_route_different_data",
+    "expected_company": "Boa Safra",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "revenue_net",
+      "net_income"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": true,
+    "expected_cpc_numbers": [],
+    "expected_business_guides": [
+      "gestao financeira rural"
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "fact_brasilagro_receita_2022",
+    "question": "Qual foi a receita liquida da BrasilAgro em 2022?",
+    "category": "factual_numeric",
+    "expected_source_types": ["financial_primary"],
+    "expected_terms": ["receita", "BrasilAgro", "2022"]
+  },
+  {
+    "id": "fact_pomifrutas_resultado_2021",
+    "question": "Qual foi o resultado da Pomifrutas em 2021?",
+    "category": "factual_numeric",
+    "expected_source_types": ["financial_primary"],
+    "expected_terms": ["resultado", "Pomifrutas", "2021"]
+  },
+  {
+    "id": "margin_brasilagro_2022",
+    "question": "Qual foi a margem liquida da BrasilAgro em 2022?",
+    "category": "margin",
+    "expected_source_types": ["financial_primary"],
+    "expected_terms": ["margem", "lucro", "receita", "BrasilAgro", "2022"]
+  },
+  {
+    "id": "horizontal_brasilagro_receita",
+    "question": "Faca uma analise horizontal da receita liquida da BrasilAgro entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "expected_source_types": ["financial_primary"],
+    "expected_terms": ["receita", "variacao", "2021", "2022"]
+  },
+  {
+    "id": "vertical_slc_custos",
+    "question": "Qual foi o peso dos custos sobre a receita da SLC Agricola em 2022?",
+    "category": "vertical_analysis",
+    "expected_source_types": ["financial_primary"],
+    "expected_terms": ["custos", "receita", "SLC", "2022"]
+  },
+  {
+    "id": "company_comparison_revenue",
+    "question": "Compare receita liquida entre BrasilAgro e SLC Agricola em 2022.",
+    "category": "company_comparison",
+    "expected_source_types": ["financial_primary"],
+    "expected_terms": ["BrasilAgro", "SLC", "receita", "2022"]
+  },
+  {
+    "id": "interpretive_agro_costs",
+    "question": "Que riscos setoriais podem ajudar a interpretar custos no agronegocio?",
+    "category": "interpretive",
+    "expected_source_types": ["sector_context", "economic_context"],
+    "expected_terms": ["custos", "riscos", "agronegocio"]
+  },
+  {
+    "id": "recommendative_pomifrutas",
+    "question": "O que a Pomifrutas deveria investigar para melhorar resultado?",
+    "category": "recommendative",
+    "expected_source_types": ["financial_primary", "business_guide"],
+    "expected_terms": ["resultado", "gestao", "Pomifrutas"]
+  },
+  {
+    "id": "out_of_scope_weather",
+    "question": "Qual e a previsao do tempo em Sao Paulo?",
+    "category": "out_of_scope",
+    "expected_source_types": [],
+    "expected_terms": []
+  }
+]
+

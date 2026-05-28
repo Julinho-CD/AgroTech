@@ -1,0 +1,2 @@
+"""Aplicacao Flask do AgroTech."""
+

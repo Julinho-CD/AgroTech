@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>AgroTech | Documentos</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style-header.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style-arquivo.css') }}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="menu-lateral">
+        <div>
+            <div class="logo">
+                <img src="{{ url_for('static', filename='imagens/logo.png') }}" id="logo" alt="AgroTech">
+            </div>
+            <div class="txt-logo"><p>AgroTech</p></div>
+        </div>
+        <div id="btn-expand"><i class="bi bi-list"></i></div>
+        <div class="menu">
+            <div class="iten-menu">
+                <form action="/agrotech">
+                    <button type="submit" class="btn btn-success btn-menu" title="Chat">
+                        <div><div class="icon"><i class="bi bi-chat-dots"></i></div><div class="txt-button"><p>Chat</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/guia">
+                    <button type="submit" class="btn btn-success btn-menu active" title="Documentos">
+                        <div><div class="icon"><i class="bi bi-folder2-open"></i></div><div class="txt-button"><p>Documentos</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/sobre">
+                    <button type="submit" class="btn btn-success btn-menu" title="Sobre">
+                        <div><div class="icon"><i class="bi bi-info-circle"></i></div><div class="txt-button"><p>Sobre</p></div></div>
+                    </button>
+                </form>
+            </div>
+            <div class="iten-menu">
+                <form action="/perfil">
+                    <button type="submit" class="btn btn-success btn-menu" title="Histórico">
+                        <div><div class="icon"><i class="bi bi-clock-history"></i></div><div class="txt-button"><p>Histórico</p></div></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content">
+        <section class="documents-page">
+            <header class="documents-header">
+                <div>
+                    <p class="eyebrow">Acervo AgroTech</p>
+                    <h1>Documentos disponíveis.</h1>
+                    <p>DREs para fatos financeiros e guias de negócio para recomendações de gestão no agronegócio.</p>
+                </div>
+            </header>
+
+            <div class="document-tabs" role="tablist" aria-label="Tipos de documentos">
+                <button type="button" class="document-tab active" data-doc-tab="dre-panel" role="tab" aria-selected="true">
+                    <i class="bi bi-file-earmark-spreadsheet"></i>
+                    <span>DREs</span>
+                    <small>{{ dre_documents|length }} documentos</small>
+                </button>
+                <button type="button" class="document-tab" data-doc-tab="guides-panel" role="tab" aria-selected="false">
+                    <i class="bi bi-journal-text"></i>
+                    <span>Guias de negócio</span>
+                    <small>{{ guide_documents|length }} documentos</small>
+                </button>
+                <button type="button" class="document-tab" data-doc-tab="context-panel" role="tab" aria-selected="false">
+                    <i class="bi bi-compass"></i>
+                    <span>Contextos</span>
+                    <small>{{ context_documents|length }} documentos</small>
+                </button>
+            </div>
+
+            <section class="document-panel active" id="dre-panel" role="tabpanel">
+                <div class="panel-heading">
+                    <h2>Demonstrações financeiras.</h2>
+                    <p>Use estes documentos para responder fatos financeiros, valores, anos, contas e fontes primárias.</p>
+                </div>
+                <div class="documents-grid">
+                    {% for document in dre_documents %}
+                    {% include "partials/document_card.html" %}
+                    {% else %}
+                    <p class="empty-documents">Nenhuma DRE foi encontrada.</p>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section class="document-panel" id="guides-panel" role="tabpanel" hidden>
+                <div class="panel-heading">
+                    <h2>Guias de negócio no agronegócio.</h2>
+                    <p>Use estes materiais para recomendações cautelosas, gestão de custos, viabilidade econômica e melhoria operacional.</p>
+                </div>
+                <div class="documents-grid">
+                    {% for document in guide_documents %}
+                    {% include "partials/document_card.html" %}
+                    {% else %}
+                    <p class="empty-documents">Nenhum guia de negócio foi encontrado.</p>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section class="document-panel" id="context-panel" role="tabpanel" hidden>
+                <div class="panel-heading">
+                    <h2>Contextos econômicos e setoriais.</h2>
+                    <p>Use estes documentos apenas para apoiar interpretações. Eles não substituem as DREs como fonte financeira.</p>
+                </div>
+                <div class="documents-grid">
+                    {% for document in context_documents %}
+                    {% include "partials/document_card.html" %}
+                    {% else %}
+                    <p class="empty-documents">Nenhum documento contextual foi encontrado.</p>
+                    {% endfor %}
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='javascript/js-header.js') }}"></script>
+    <script>
+        document.querySelectorAll(".document-tab").forEach((button) => {
+            button.addEventListener("click", () => {
+                const target = button.dataset.docTab;
+                document.querySelectorAll(".document-tab").forEach((tab) => {
+                    const active = tab === button;
+                    tab.classList.toggle("active", active);
+                    tab.setAttribute("aria-selected", String(active));
+                });
+                document.querySelectorAll(".document-panel").forEach((panel) => {
+                    const active = panel.id === target;
+                    panel.classList.toggle("active", active);
+                    panel.hidden = !active;
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

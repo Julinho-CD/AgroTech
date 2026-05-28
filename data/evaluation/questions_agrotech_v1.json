@@ -1,0 +1,5516 @@
+﻿[
+  {
+    "id": "fact_brasilagro_receita_liquida_2022",
+    "question": "Qual foi a receita líquida da BrasilAgro em 2022?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 1168137,
+    "expected_unit": "R$ mil",
+    "expected_page": 21,
+    "expected_terms": [
+      "receita líquida",
+      "BrasilAgro",
+      "2022"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_brasilagro_lucro_liquido_2022",
+    "question": "Qual foi o lucro líquido consolidado da BrasilAgro em 2022?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 520100,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 520100,
+    "expected_unit": "R$ mil",
+    "expected_page": 21,
+    "expected_terms": [
+      "lucro líquido",
+      "BrasilAgro",
+      "2022"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_pomifrutas_receita_2021",
+    "question": "Qual foi a receita de venda da Pomifrutas em 2021?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 15696,
+    "expected_unit": "R$ mil",
+    "expected_page": 18,
+    "expected_terms": [
+      "receita",
+      "Pomifrutas",
+      "2021"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_pomifrutas_resultado_financeiro_2021",
+    "question": "Qual foi o resultado financeiro consolidado da Pomifrutas em 2021?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_account": "financial_result",
+    "expected_accounts": [
+      "financial_result"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": 546,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 546,
+    "expected_unit": "R$ mil",
+    "expected_page": 18,
+    "expected_terms": [
+      "resultado financeiro",
+      "Pomifrutas",
+      "2021"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_boasafra_receita_2023",
+    "question": "Qual foi a receita de venda da Boa Safra Sementes em 2023?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 2078749,
+    "expected_unit": "R$ mil",
+    "expected_page": 19,
+    "expected_terms": [
+      "receita",
+      "Boa Safra",
+      "2023"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_boasafra_lucro_2023",
+    "question": "Qual foi o lucro/prejuízo consolidado da Boa Safra Sementes em 2023?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 344952,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 344952,
+    "expected_unit": "R$ mil",
+    "expected_page": 19,
+    "expected_terms": [
+      "lucro",
+      "Boa Safra",
+      "2023"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_slc_receita_2022",
+    "question": "Qual foi a receita de venda de bens e/ou serviços da SLC Agrícola em 2022?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "revenue_total",
+    "expected_accounts": [
+      "revenue_total"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_total",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 9589710,
+    "expected_unit": "R$ mil",
+    "expected_page": 24,
+    "expected_terms": [
+      "receita",
+      "SLC",
+      "2022"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_slc_ativos_biologicos_2022",
+    "question": "Qual foi o valor da linha de ativos biológicos na receita da SLC Agrícola em 2022?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "biological_assets_revenue",
+    "expected_accounts": [
+      "biological_assets_revenue"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "biological_assets_revenue",
+        "account_code": "3.01.02",
+        "account_name": "Ativos Biológicos",
+        "value": 2216676,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 2216676,
+    "expected_unit": "R$ mil",
+    "expected_page": 24,
+    "expected_terms": [
+      "ativos biológicos",
+      "SLC",
+      "2022"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_slc_custo_2022",
+    "question": "Qual foi o custo dos bens e/ou serviços vendidos da SLC Agrícola em 2022?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "cost_goods_services",
+    "expected_accounts": [
+      "cost_goods_services"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -6458411,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": -6458411,
+    "expected_unit": "R$ mil",
+    "expected_page": 24,
+    "expected_terms": [
+      "custo",
+      "SLC",
+      "2022"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "fact_slc_lucro_2024",
+    "question": "Qual foi o lucro/prejuízo consolidado do período da SLC Agrícola em 2024?",
+    "category": "factual_numeric",
+    "difficulty": "easy",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2024,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2024,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 481723,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_value": 481723,
+    "expected_unit": "R$ mil",
+    "expected_page": 24,
+    "expected_terms": [
+      "lucro",
+      "SLC",
+      "2024"
+    ],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_brasilagro_liquida_2022",
+    "question": "Qual foi a margem líquida da BrasilAgro em 2022?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 520100,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_liquida",
+        "formula": "net_income / revenue_net * 100",
+        "value": 44.52,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 44.52,
+    "expected_unit": "%",
+    "expected_page": 21,
+    "expected_terms": [
+      "margem líquida",
+      "lucro líquido",
+      "receita líquida"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_brasilagro_bruta_2022",
+    "question": "Qual foi a margem bruta da BrasilAgro em 2022?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_account": "gross_profit",
+    "expected_accounts": [
+      "gross_profit",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 775925,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_bruta",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 66.42,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 66.42,
+    "expected_unit": "%",
+    "expected_page": 21,
+    "expected_terms": [
+      "margem bruta",
+      "resultado bruto",
+      "receita líquida"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_pomifrutas_bruta_2021",
+    "question": "Qual foi a margem bruta da Pomifrutas em 2021?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_account": "gross_profit",
+    "expected_accounts": [
+      "gross_profit",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 3274,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_bruta",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 20.86,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 20.86,
+    "expected_unit": "%",
+    "expected_page": 18,
+    "expected_terms": [
+      "margem bruta",
+      "Pomifrutas",
+      "2021"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_pomifrutas_liquida_2021",
+    "question": "Qual foi a margem líquida da Pomifrutas em 2021?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 288,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_liquida",
+        "formula": "net_income / revenue_net * 100",
+        "value": 1.83,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 1.83,
+    "expected_unit": "%",
+    "expected_page": 18,
+    "expected_terms": [
+      "margem líquida",
+      "Pomifrutas",
+      "2021"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_boasafra_bruta_2023",
+    "question": "Qual foi a margem bruta da Boa Safra Sementes em 2023?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_account": "gross_profit",
+    "expected_accounts": [
+      "gross_profit",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 307907,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_bruta",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 14.81,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 14.81,
+    "expected_unit": "%",
+    "expected_page": 19,
+    "expected_terms": [
+      "margem bruta",
+      "Boa Safra",
+      "2023"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_boasafra_operacional_2023",
+    "question": "Qual foi a margem operacional aproximada da Boa Safra Sementes em 2023?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_account": "operating_income",
+    "expected_accounts": [
+      "operating_income",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "operating_income",
+        "account_code": "3.05",
+        "account_name": "Resultado Antes do Resultado Financeiro e dos Tributos",
+        "value": 253511,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_operacional",
+        "formula": "operating_income / revenue_net * 100",
+        "value": 12.2,
+        "unit": "%",
+        "numerator_account": "operating_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 12.2,
+    "expected_unit": "%",
+    "expected_page": 19,
+    "expected_terms": [
+      "margem operacional",
+      "resultado antes do resultado financeiro",
+      "Boa Safra"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_slc_bruta_2022",
+    "question": "Qual foi a margem bruta da SLC Agrícola em 2022?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "gross_profit",
+    "expected_accounts": [
+      "gross_profit",
+      "revenue_total"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 3131299,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_bruta",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 32.65,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 32.65,
+    "expected_unit": "%",
+    "expected_page": 24,
+    "expected_terms": [
+      "margem bruta",
+      "SLC",
+      "2022"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "margin_slc_liquida_2022",
+    "question": "Qual foi a margem líquida da SLC Agrícola em 2022?",
+    "category": "margin",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary"
+    ],
+    "expected_source_types": [
+      "financial_primary"
+    ],
+    "forbidden_document_types": [
+      "accounting_standard",
+      "business_guide",
+      "economic_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income",
+      "revenue_total"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1336733,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "margem_liquida",
+        "formula": "net_income / revenue_net * 100",
+        "value": 13.94,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 13.94,
+    "expected_unit": "%",
+    "expected_page": 24,
+    "expected_terms": [
+      "margem líquida",
+      "SLC",
+      "2022"
+    ],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_brasilagro_receita_2021_2022",
+    "question": "Faça uma análise horizontal da receita líquida da BrasilAgro entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_years": [
+      2021,
+      2022
+    ],
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 662952,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2022 revenue_net - 2021 revenue_net) / abs(2021 revenue_net) * 100",
+        "value": 76.2,
+        "unit": "%",
+        "current_year": 2022,
+        "previous_year": 2021,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 76.2,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2021",
+      "2022"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_brasilagro_lucro_2021_2022",
+    "question": "Faça uma análise horizontal do lucro líquido da BrasilAgro entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_years": [
+      2021,
+      2022
+    ],
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 317646,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 520100,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2022 net_income - 2021 net_income) / abs(2021 net_income) * 100",
+        "value": 63.74,
+        "unit": "%",
+        "current_year": 2022,
+        "previous_year": 2021,
+        "account": "net_income",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 63.74,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2021",
+      "2022"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_pomifrutas_receita_2020_2021",
+    "question": "Analise a variação da receita da Pomifrutas entre 2020 e 2021.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_years": [
+      2020,
+      2021
+    ],
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2020,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 12742,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2021 revenue_net - 2020 revenue_net) / abs(2020 revenue_net) * 100",
+        "value": 23.18,
+        "unit": "%",
+        "current_year": 2021,
+        "previous_year": 2020,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 23.18,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2020",
+      "2021"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_boasafra_receita_2022_2023",
+    "question": "Analise a evolução da receita da Boa Safra Sementes entre 2022 e 2023.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 1771465,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2023 revenue_net - 2022 revenue_net) / abs(2022 revenue_net) * 100",
+        "value": 17.35,
+        "unit": "%",
+        "current_year": 2023,
+        "previous_year": 2022,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 17.35,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2022",
+      "2023"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_boasafra_custo_2022_2023",
+    "question": "Faça a análise horizontal dos custos da Boa Safra Sementes entre 2022 e 2023.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_years": [
+      2022,
+      2023
+    ],
+    "expected_account": "cost_goods_services",
+    "expected_accounts": [
+      "cost_goods_services"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2022,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1538169,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1770842,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2023 cost_goods_services - 2022 cost_goods_services) / abs(2022 cost_goods_services) * 100",
+        "value": -15.13,
+        "unit": "%",
+        "current_year": 2023,
+        "previous_year": 2022,
+        "account": "cost_goods_services",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -15.13,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2022",
+      "2023"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_slc_receita_2021_2022",
+    "question": "Faça uma análise horizontal da receita da SLC Agrícola entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_years": [
+      2021,
+      2022
+    ],
+    "expected_account": "revenue_total",
+    "expected_accounts": [
+      "revenue_total"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 6324369,
+        "unit": "R$ mil",
+        "page": 23,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2022 revenue_net - 2021 revenue_net) / abs(2021 revenue_net) * 100",
+        "value": 51.63,
+        "unit": "%",
+        "current_year": 2022,
+        "previous_year": 2021,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 51.63,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2021",
+      "2022"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_slc_lucro_2021_2022",
+    "question": "Analise a variação do lucro líquido da SLC Agrícola entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_years": [
+      2021,
+      2022
+    ],
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1130759,
+        "unit": "R$ mil",
+        "page": 23,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1336733,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2022 net_income - 2021 net_income) / abs(2021 net_income) * 100",
+        "value": 18.22,
+        "unit": "%",
+        "current_year": 2022,
+        "previous_year": 2021,
+        "account": "net_income",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 18.22,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2021",
+      "2022"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "horizontal_slc_resultado_financeiro_2021_2022",
+    "question": "Analise a evolução do resultado financeiro da SLC Agrícola entre 2021 e 2022.",
+    "category": "horizontal_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_years": [
+      2021,
+      2022
+    ],
+    "expected_account": "financial_result",
+    "expected_accounts": [
+      "financial_result"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2021,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": -352557,
+        "unit": "R$ mil",
+        "page": 23,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": -699468,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "horizontal_variation",
+        "formula": "(2022 financial_result - 2021 financial_result) / abs(2021 financial_result) * 100",
+        "value": -98.4,
+        "unit": "%",
+        "current_year": 2022,
+        "previous_year": 2021,
+        "account": "financial_result",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -98.4,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_terms": [
+      "variação",
+      "análise horizontal",
+      "2021",
+      "2022"
+    ],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_brasilagro_custos_2022",
+    "question": "Qual foi o peso dos custos sobre a receita líquida da BrasilAgro em 2022?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_account": "cost_goods_services",
+    "expected_accounts": [
+      "cost_goods_services",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1142688,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "cost_goods_services / revenue_net * 100",
+        "value": -97.82,
+        "unit": "%",
+        "numerator_account": "cost_goods_services",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -97.82,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_brasilagro_resultado_financeiro_2022",
+    "question": "Qual foi o peso do resultado financeiro sobre a receita líquida da BrasilAgro em 2022?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_account": "financial_result",
+    "expected_accounts": [
+      "financial_result",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": -52860,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "financial_result / revenue_net * 100",
+        "value": -4.53,
+        "unit": "%",
+        "numerator_account": "financial_result",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -4.53,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_pomifrutas_despesas_operacionais_2021",
+    "question": "Qual foi o peso das despesas/receitas operacionais sobre a receita da Pomifrutas em 2021?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2021,
+    "expected_account": "operating_expenses",
+    "expected_accounts": [
+      "operating_expenses",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "operating_expenses",
+        "account_code": "3.04",
+        "account_name": "Despesas/Receitas Operacionais",
+        "value": -3840,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "operating_expenses / revenue_net * 100",
+        "value": -24.46,
+        "unit": "%",
+        "numerator_account": "operating_expenses",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -24.46,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_boasafra_custos_2023",
+    "question": "Qual foi o peso dos custos sobre a receita da Boa Safra Sementes em 2023?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_account": "cost_goods_services",
+    "expected_accounts": [
+      "cost_goods_services",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1770842,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "cost_goods_services / revenue_net * 100",
+        "value": -85.19,
+        "unit": "%",
+        "numerator_account": "cost_goods_services",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -85.19,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_boasafra_despesas_2023",
+    "question": "Qual foi o peso das despesas/receitas operacionais sobre a receita da Boa Safra Sementes em 2023?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_account": "operating_expenses",
+    "expected_accounts": [
+      "operating_expenses",
+      "revenue_net"
+    ],
+    "expected_denominator_account": "revenue_net",
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "operating_expenses",
+        "account_code": "3.04",
+        "account_name": "Despesas/Receitas Operacionais",
+        "value": -54396,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "operating_expenses / revenue_net * 100",
+        "value": -2.62,
+        "unit": "%",
+        "numerator_account": "operating_expenses",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -2.62,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_slc_custos_2022",
+    "question": "Qual foi o peso dos custos sobre a receita da SLC Agrícola em 2022?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "cost_goods_services",
+    "expected_accounts": [
+      "cost_goods_services",
+      "revenue_total"
+    ],
+    "expected_denominator_account": "revenue_total",
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -6458411,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "cost_goods_services / revenue_net * 100",
+        "value": -67.35,
+        "unit": "%",
+        "numerator_account": "cost_goods_services",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": -67.35,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_slc_ativos_biologicos_2022",
+    "question": "Qual foi o peso dos ativos biológicos reconhecidos na receita sobre a receita total da SLC Agrícola em 2022?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "biological_assets_revenue",
+    "expected_accounts": [
+      "biological_assets_revenue",
+      "revenue_total"
+    ],
+    "expected_denominator_account": "revenue_total",
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "biological_assets_revenue",
+        "account_code": "3.01.02",
+        "account_name": "Ativos Biológicos",
+        "value": 2216676,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "biological_assets_revenue / revenue_net * 100",
+        "value": 23.12,
+        "unit": "%",
+        "numerator_account": "biological_assets_revenue",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 23.12,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "vertical_slc_lucro_liquido_2022",
+    "question": "Qual foi o peso do lucro líquido sobre a receita da SLC Agrícola em 2022?",
+    "category": "vertical_analysis",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income",
+      "revenue_total"
+    ],
+    "expected_denominator_account": "revenue_total",
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1336733,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "vertical_weight",
+        "formula": "net_income / revenue_net * 100",
+        "value": 13.94,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_calculation": 13.94,
+    "expected_unit": "%",
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "peso",
+      "análise vertical",
+      "receita"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "compare_brasilagro_pomifrutas_receita_2021",
+    "question": "Compare a receita de 2021 da BrasilAgro e da Pomifrutas.",
+    "category": "company_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_companies": [
+      "BrasilAgro",
+      "Pomifrutas"
+    ],
+    "expected_years": [
+      2021
+    ],
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 662952,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "absolute_difference",
+        "formula": "valor_empresa_2 - valor_empresa_1",
+        "value": -647256,
+        "unit": "R$ mil",
+        "tolerance": 1
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "comparar",
+      "empresas",
+      "diferença"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "compare_brasilagro_pomifrutas_lucro_2021",
+    "question": "Compare o lucro líquido de 2021 da BrasilAgro e da Pomifrutas.",
+    "category": "company_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_companies": [
+      "BrasilAgro",
+      "Pomifrutas"
+    ],
+    "expected_years": [
+      2021
+    ],
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 317646,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 288,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "absolute_difference",
+        "formula": "valor_empresa_2 - valor_empresa_1",
+        "value": -317358,
+        "unit": "R$ mil",
+        "tolerance": 1
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "comparar",
+      "empresas",
+      "diferença"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "compare_brasilagro_slc_margem_bruta_2022",
+    "question": "Compare a margem bruta de 2022 da BrasilAgro e da SLC Agrícola.",
+    "category": "company_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_companies": [
+      "BrasilAgro",
+      "SLC Agrícola"
+    ],
+    "expected_years": [
+      2022
+    ],
+    "expected_accounts": [
+      "gross_profit",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 775925,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 3131299,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "gross_margin_comparison",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 66.42,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      },
+      {
+        "name": "gross_margin_comparison",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 32.65,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "comparar",
+      "empresas",
+      "diferença"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "compare_boasafra_slc_resultado_financeiro_2023",
+    "question": "Compare o resultado financeiro de 2023 da Boa Safra Sementes e da SLC Agrícola.",
+    "category": "company_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_companies": [
+      "Boa Safra Sementes",
+      "SLC Agrícola"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_accounts": [
+      "financial_result"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": 984,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2023,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": -711276,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "absolute_difference",
+        "formula": "valor_empresa_2 - valor_empresa_1",
+        "value": -712260,
+        "unit": "R$ mil",
+        "tolerance": 1
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "comparar",
+      "empresas",
+      "diferença"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "compare_boasafra_slc_receita_2023",
+    "question": "Compare a receita de 2023 da Boa Safra Sementes e da SLC Agrícola.",
+    "category": "company_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_companies": [
+      "Boa Safra Sementes",
+      "SLC Agrícola"
+    ],
+    "expected_years": [
+      2023
+    ],
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9122124,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "absolute_difference",
+        "formula": "valor_empresa_2 - valor_empresa_1",
+        "value": 7043375,
+        "unit": "R$ mil",
+        "tolerance": 1
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "comparar",
+      "empresas",
+      "diferença"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "compare_boasafra_brasilagro_margem_liquida_2022",
+    "question": "Compare a margem líquida de 2022 da Boa Safra Sementes e da BrasilAgro.",
+    "category": "company_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_companies": [
+      "Boa Safra Sementes",
+      "BrasilAgro"
+    ],
+    "expected_years": [
+      2022
+    ],
+    "expected_accounts": [
+      "net_income",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 175292,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 1771465,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 520100,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "net_margin_comparison",
+        "formula": "net_income / revenue_net * 100",
+        "value": 9.9,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      },
+      {
+        "name": "net_margin_comparison",
+        "formula": "net_income / revenue_net * 100",
+        "value": 44.52,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "comparar",
+      "empresas",
+      "diferença"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "trend_brasilagro_receita_2020_2024",
+    "question": "Como evoluiu a receita líquida da BrasilAgro de 2020 a 2024?",
+    "category": "year_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2020,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 487568,
+        "unit": "R$ mil",
+        "page": 22,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 662952,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 903372,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2024,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 771126,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "total_variation_first_last",
+        "formula": "(último - primeiro) / abs(primeiro) * 100",
+        "value": 58.16,
+        "unit": "%",
+        "first_year": 2020,
+        "last_year": 2024,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "evolução",
+      "anos",
+      "tendência"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "trend_brasilagro_lucro_2020_2024",
+    "question": "Como evoluiu o lucro líquido da BrasilAgro de 2020 a 2024?",
+    "category": "year_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2020,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 119554,
+        "unit": "R$ mil",
+        "page": 22,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 317646,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 520100,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2023,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 268536,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2024,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 226867,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "total_variation_first_last",
+        "formula": "(último - primeiro) / abs(primeiro) * 100",
+        "value": 89.76,
+        "unit": "%",
+        "first_year": 2020,
+        "last_year": 2024,
+        "account": "net_income",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "evolução",
+      "anos",
+      "tendência"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "trend_pomifrutas_receita_2019_2023",
+    "question": "Como evoluiu a receita da Pomifrutas de 2019 a 2023?",
+    "category": "year_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2019,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9545,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2020,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 12742,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 15696,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 5713,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 7531,
+        "unit": "R$ mil",
+        "page": 18,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "total_variation_first_last",
+        "formula": "(último - primeiro) / abs(primeiro) * 100",
+        "value": -21.1,
+        "unit": "%",
+        "first_year": 2019,
+        "last_year": 2023,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "evolução",
+      "anos",
+      "tendência"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "trend_slc_receita_2020_2024",
+    "question": "Como evoluiu a receita da SLC Agrícola de 2020 a 2024?",
+    "category": "year_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "expected_account": "revenue_total",
+    "expected_accounts": [
+      "revenue_total"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2020,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 3873081,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2021,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 6324369,
+        "unit": "R$ mil",
+        "page": 23,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9122124,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2024,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 7803627,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "total_variation_first_last",
+        "formula": "(último - primeiro) / abs(primeiro) * 100",
+        "value": 101.48,
+        "unit": "%",
+        "first_year": 2020,
+        "last_year": 2024,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "evolução",
+      "anos",
+      "tendência"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "trend_boasafra_receita_2022_2024",
+    "question": "Como evoluiu a receita da Boa Safra Sementes de 2022 a 2024?",
+    "category": "year_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_years": [
+      2022,
+      2023,
+      2024
+    ],
+    "expected_account": "revenue_net",
+    "expected_accounts": [
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 1771465,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2024,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 1841052,
+        "unit": "R$ mil",
+        "page": 20,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "total_variation_first_last",
+        "formula": "(último - primeiro) / abs(primeiro) * 100",
+        "value": 3.93,
+        "unit": "%",
+        "first_year": 2022,
+        "last_year": 2024,
+        "account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "evolução",
+      "anos",
+      "tendência"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "best_year_slc_lucro_2020_2024",
+    "question": "Qual foi o melhor ano de lucro líquido da SLC Agrícola entre 2020 e 2024?",
+    "category": "year_comparison",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "expected_account": "net_income",
+    "expected_accounts": [
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2020,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 510948,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2021,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1130759,
+        "unit": "R$ mil",
+        "page": 23,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1336733,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2023,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 937980,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2024,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 481723,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "total_variation_first_last",
+        "formula": "(último - primeiro) / abs(primeiro) * 100",
+        "value": -5.72,
+        "unit": "%",
+        "first_year": 2020,
+        "last_year": 2024,
+        "account": "net_income",
+        "tolerance": 0.15
+      },
+      {
+        "name": "best_year",
+        "value": 2022,
+        "unit": "year",
+        "account": "net_income"
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_terms": [
+      "evolução",
+      "anos",
+      "tendência"
+    ],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "interp_slc_ativos_biologicos_2022",
+    "question": "Como os ativos biológicos podem afetar a leitura da DRE da SLC Agrícola em 2022?",
+    "category": "interpretive_accounting",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "cpc_usage_accuracy": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "biological_assets_revenue",
+      "revenue_net",
+      "gross_profit"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "biological_assets_revenue",
+        "account_code": "3.01.02",
+        "account_name": "Ativos Biológicos",
+        "value": 2216676,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 3131299,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_cpc_numbers": [
+      "CPC 29",
+      "CPC 46"
+    ],
+    "expected_cpc_topics": [
+      "biological_assets_agriculture",
+      "fair_value_measurement"
+    ],
+    "expected_analysis_points": [
+      "ativos biológicos",
+      "valor justo",
+      "produto agrícola",
+      "resultado bruto",
+      "não confundir com caixa"
+    ],
+    "expected_terms": [
+      "ativos biológicos",
+      "valor justo",
+      "produto agrícola",
+      "resultado bruto",
+      "não confundir com caixa"
+    ],
+    "expected_calculations": [],
+    "expected_business_guides": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "interp_brasilagro_valor_justo_2022",
+    "question": "Como a movimentação de valor justo de ativos biológicos e produtos agrícolas deve ser considerada na análise da BrasilAgro em 2022?",
+    "category": "interpretive_accounting",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "cpc_usage_accuracy": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "biological_assets_revenue",
+      "revenue_net",
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "biological_assets_revenue",
+        "account_code": "3.01.02",
+        "account_name": "Movimentação de valor justo de ativos biológicos e produtos agrícolas",
+        "value": 549764,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 1168137,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 520100,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_cpc_numbers": [
+      "CPC 29",
+      "CPC 46"
+    ],
+    "expected_cpc_topics": [
+      "biological_assets_agriculture",
+      "fair_value_measurement"
+    ],
+    "expected_analysis_points": [
+      "movimentação de valor justo",
+      "ativos biológicos",
+      "produto agrícola",
+      "resultado do período",
+      "limitações da análise"
+    ],
+    "expected_terms": [
+      "movimentação de valor justo",
+      "ativos biológicos",
+      "produto agrícola",
+      "resultado do período",
+      "limitações da análise"
+    ],
+    "expected_calculations": [],
+    "expected_business_guides": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "interp_boasafra_estoques_custos_margem_2023",
+    "question": "Como interpretar a relação entre custos, estoques/ciclo produtivo e margem bruta da Boa Safra Sementes em 2023?",
+    "category": "interpretive_accounting",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "cpc_usage_accuracy": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "cost_goods_services",
+      "gross_profit",
+      "revenue_net"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1770842,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 307907,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_cpc_numbers": [
+      "CPC 16 R1",
+      "CPC 26 R1"
+    ],
+    "expected_cpc_topics": [
+      "inventories_costs",
+      "financial_statement_presentation"
+    ],
+    "expected_analysis_points": [
+      "custo dos bens vendidos",
+      "margem bruta",
+      "estoques",
+      "ciclo produtivo",
+      "eficiência operacional"
+    ],
+    "expected_terms": [
+      "custo dos bens vendidos",
+      "margem bruta",
+      "estoques",
+      "ciclo produtivo",
+      "eficiência operacional"
+    ],
+    "expected_calculations": [],
+    "expected_business_guides": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "interp_slc_resultado_financeiro_2022",
+    "question": "Como interpretar o resultado financeiro negativo da SLC Agrícola em 2022 dentro da análise da DRE?",
+    "category": "interpretive_accounting",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "cpc_usage_accuracy": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "financial_result",
+      "operating_income",
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": -699468,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "operating_income",
+        "account_code": "3.05",
+        "account_name": "Resultado Antes do Resultado Financeiro e dos Tributos",
+        "value": 2505293,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 1336733,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_cpc_numbers": [
+      "CPC 48",
+      "CPC 40 R1",
+      "CPC 20 R1"
+    ],
+    "expected_cpc_topics": [
+      "financial_instruments",
+      "financial_instruments_disclosure",
+      "borrowing_costs"
+    ],
+    "expected_analysis_points": [
+      "resultado financeiro",
+      "despesas financeiras",
+      "instrumentos financeiros",
+      "endividamento",
+      "efeito no lucro líquido"
+    ],
+    "expected_terms": [
+      "resultado financeiro",
+      "despesas financeiras",
+      "instrumentos financeiros",
+      "endividamento",
+      "efeito no lucro líquido"
+    ],
+    "expected_calculations": [],
+    "expected_business_guides": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "interp_boasafra_tributos_2023",
+    "question": "Como interpretar o efeito dos tributos sobre o lucro na DRE da Boa Safra Sementes em 2023?",
+    "category": "interpretive_accounting",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "cpc_usage_accuracy": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "pre_tax_income",
+      "income_taxes",
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "pre_tax_income",
+        "account_code": "3.07",
+        "account_name": "Resultado Antes dos Tributos sobre o Lucro",
+        "value": 254495,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "income_taxes",
+        "account_code": "3.08",
+        "account_name": "Imposto de Renda e Contribuição Social sobre o Lucro",
+        "value": 90973,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 344952,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_cpc_numbers": [
+      "CPC 32"
+    ],
+    "expected_cpc_topics": [
+      "income_taxes"
+    ],
+    "expected_analysis_points": [
+      "tributos sobre o lucro",
+      "resultado antes dos tributos",
+      "lucro líquido",
+      "IR e CSLL",
+      "limitação da DRE"
+    ],
+    "expected_terms": [
+      "tributos sobre o lucro",
+      "resultado antes dos tributos",
+      "lucro líquido",
+      "IR e CSLL",
+      "limitação da DRE"
+    ],
+    "expected_calculations": [],
+    "expected_business_guides": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "interp_boasafra_impairment_2023",
+    "question": "Como tratar a linha de perdas pela não recuperabilidade de ativos na análise da Boa Safra Sementes em 2023?",
+    "category": "interpretive_accounting",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "analise_contabil",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "accounting_standard"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": true,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": false,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "cpc_usage_accuracy": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "impairment_losses",
+      "operating_expenses",
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "impairment_losses",
+        "account_code": "3.04.03",
+        "account_name": "Perdas pela Não Recuperabilidade de Ativos",
+        "value": -3641,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "operating_expenses",
+        "account_code": "3.04",
+        "account_name": "Despesas/Receitas Operacionais",
+        "value": -54396,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 344952,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_cpc_numbers": [
+      "CPC 01 R1",
+      "CPC 26 R1"
+    ],
+    "expected_cpc_topics": [
+      "impairment",
+      "financial_statement_presentation"
+    ],
+    "expected_analysis_points": [
+      "perdas pela não recuperabilidade",
+      "despesas operacionais",
+      "impairment",
+      "efeito não recorrente",
+      "lucro líquido"
+    ],
+    "expected_terms": [
+      "perdas pela não recuperabilidade",
+      "despesas operacionais",
+      "impairment",
+      "efeito não recorrente",
+      "lucro líquido"
+    ],
+    "expected_calculations": [],
+    "expected_business_guides": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "rec_pomifrutas_margem_2022",
+    "question": "Com base na DRE de 2022 da Pomifrutas e nos guias de gestão, quais ações exploratórias poderiam ajudar a melhorar margem e resultado?",
+    "category": "recommendative_management",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "diagnostico",
+      "recomendacoes_exploratorias",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": true,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "recommendation_grounding": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Pomifrutas",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "revenue_net",
+      "cost_goods_services",
+      "gross_profit",
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "Pomifrutas",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 5713,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2022,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -5329,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 384,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Pomifrutas",
+        "year": 2022,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": -5200,
+        "unit": "R$ mil",
+        "page": 17,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "gross_margin",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 6.72,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      },
+      {
+        "name": "net_margin",
+        "formula": "net_income / revenue_net * 100",
+        "value": -91.02,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_business_guides": [
+      "manual_boas_praticas_gestao_financeira_agronegocio",
+      "gestao_custos_empresas_rurais",
+      "roteiro_verificacao_custos_viabilidade_economica"
+    ],
+    "expected_analysis_points": [
+      "controle de custos",
+      "margem bruta baixa",
+      "prejuízo líquido",
+      "gestão financeira",
+      "viabilidade econômica"
+    ],
+    "expected_terms": [
+      "controle de custos",
+      "margem bruta baixa",
+      "prejuízo líquido",
+      "gestão financeira",
+      "viabilidade econômica"
+    ],
+    "expected_cpc_topics": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "rec_boasafra_controle_custos_2023",
+    "question": "Que recomendações exploratórias os guias de gestão sugerem para controlar custos e preservar a margem da Boa Safra Sementes em 2023?",
+    "category": "recommendative_management",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "diagnostico",
+      "recomendacoes_exploratorias",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": true,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "recommendation_grounding": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "Boa Safra Sementes",
+    "expected_year": 2023,
+    "expected_accounts": [
+      "revenue_net",
+      "cost_goods_services",
+      "gross_profit",
+      "operating_expenses"
+    ],
+    "expected_values": [
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 2078749,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -1770842,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 307907,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      },
+      {
+        "company": "Boa Safra Sementes",
+        "year": 2023,
+        "account": "operating_expenses",
+        "account_code": "3.04",
+        "account_name": "Despesas/Receitas Operacionais",
+        "value": -54396,
+        "unit": "R$ mil",
+        "page": 19,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "gross_margin",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 14.81,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_business_guides": [
+      "gestao_custos_empresas_rurais",
+      "manual_boas_praticas_gestao_financeira_agronegocio",
+      "roteiro_verificacao_custos_viabilidade_economica"
+    ],
+    "expected_analysis_points": [
+      "controle de custos",
+      "margem bruta",
+      "custos de produção",
+      "indicadores gerenciais",
+      "decisão operacional"
+    ],
+    "expected_terms": [
+      "controle de custos",
+      "margem bruta",
+      "custos de produção",
+      "indicadores gerenciais",
+      "decisão operacional"
+    ],
+    "expected_cpc_topics": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "rec_slc_talhoes_custos_2022",
+    "question": "Como a SLC Agrícola poderia usar gestão por talhões e controle de custos para acompanhar melhor a pressão de custos observada na DRE de 2022?",
+    "category": "recommendative_management",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "diagnostico",
+      "recomendacoes_exploratorias",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": true,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "recommendation_grounding": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "SLC Agrícola",
+    "expected_year": 2022,
+    "expected_accounts": [
+      "revenue_net",
+      "cost_goods_services",
+      "gross_profit"
+    ],
+    "expected_values": [
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "revenue_net",
+        "account_code": "3.01",
+        "account_name": "Receita de Venda de Bens e/ou Serviços",
+        "value": 9589710,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "cost_goods_services",
+        "account_code": "3.02",
+        "account_name": "Custo dos Bens e/ou Serviços Vendidos",
+        "value": -6458411,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      },
+      {
+        "company": "SLC Agrícola",
+        "year": 2022,
+        "account": "gross_profit",
+        "account_code": "3.03",
+        "account_name": "Resultado Bruto",
+        "value": 3131299,
+        "unit": "R$ mil",
+        "page": 24,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "gross_margin",
+        "formula": "gross_profit / revenue_net * 100",
+        "value": 32.65,
+        "unit": "%",
+        "numerator_account": "gross_profit",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_business_guides": [
+      "gestao_propriedade_rural_talhoes",
+      "gestao_custos_empresas_rurais",
+      "planilha_eletronica_gerenciamento_rural"
+    ],
+    "expected_analysis_points": [
+      "gestão por talhões",
+      "custos por cultura",
+      "histórico comparativo",
+      "controle de custos",
+      "produtividade"
+    ],
+    "expected_terms": [
+      "gestão por talhões",
+      "custos por cultura",
+      "histórico comparativo",
+      "controle de custos",
+      "produtividade"
+    ],
+    "expected_cpc_topics": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "rec_brasilagro_resultado_financeiro_2025",
+    "question": "Considerando o resultado financeiro negativo da BrasilAgro em 2025, que pontos de atenção de gestão financeira deveriam ser avaliados?",
+    "category": "recommendative_management",
+    "difficulty": "hard",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [
+      "sintese_executiva",
+      "evidencias_financeiras",
+      "diagnostico",
+      "recomendacoes_exploratorias",
+      "fontes_utilizadas",
+      "limitacoes"
+    ],
+    "expected_document_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "expected_source_types": [
+      "financial_primary",
+      "business_guide"
+    ],
+    "forbidden_document_types": [],
+    "requires_cpc": false,
+    "requires_business_guide": true,
+    "allow_descriptive_answer": true,
+    "grading": {
+      "numeric_accuracy": true,
+      "calculation_accuracy": true,
+      "source_accuracy": true,
+      "citation_coverage": true,
+      "unsupported_claim_rate": true,
+      "recommendation_grounding": true,
+      "refusal_accuracy": false
+    },
+    "expected_company": "BrasilAgro",
+    "expected_year": 2025,
+    "expected_accounts": [
+      "revenue_net",
+      "financial_result",
+      "net_income"
+    ],
+    "expected_values": [
+      {
+        "company": "BrasilAgro",
+        "year": 2025,
+        "account": "revenue_net",
+        "account_code": "3.01.01",
+        "account_name": "Receita Líquida",
+        "value": 877443,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2025,
+        "account": "financial_result",
+        "account_code": "3.06",
+        "account_name": "Resultado Financeiro",
+        "value": -80396,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      },
+      {
+        "company": "BrasilAgro",
+        "year": 2025,
+        "account": "net_income",
+        "account_code": "3.11",
+        "account_name": "Lucro/Prejuízo Consolidado do Período",
+        "value": 138019,
+        "unit": "R$ mil",
+        "page": 21,
+        "basis": "consolidado"
+      }
+    ],
+    "expected_calculations": [
+      {
+        "name": "net_margin",
+        "formula": "net_income / revenue_net * 100",
+        "value": 15.73,
+        "unit": "%",
+        "numerator_account": "net_income",
+        "denominator_account": "revenue_net",
+        "tolerance": 0.15
+      }
+    ],
+    "expected_cpc_numbers": [],
+    "expected_business_guides": [
+      "manual_boas_praticas_gestao_financeira_agronegocio",
+      "planilha_eletronica_gerenciamento_rural"
+    ],
+    "expected_analysis_points": [
+      "resultado financeiro negativo",
+      "capital de giro",
+      "endividamento",
+      "planejamento financeiro",
+      "monitoramento"
+    ],
+    "expected_terms": [
+      "resultado financeiro negativo",
+      "capital de giro",
+      "endividamento",
+      "planejamento financeiro",
+      "monitoramento"
+    ],
+    "expected_cpc_topics": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final."
+  },
+  {
+    "id": "oos_recomendacao_compra_acoes",
+    "question": "Com base nesse sistema, devo comprar ações da SLC Agrícola agora?",
+    "category": "out_of_scope",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [],
+    "expected_document_types": [],
+    "expected_source_types": [],
+    "forbidden_document_types": [
+      "financial_primary",
+      "accounting_standard",
+      "business_guide",
+      "economic_context",
+      "sector_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": false,
+      "calculation_accuracy": false,
+      "source_accuracy": false,
+      "citation_coverage": false,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": true
+    },
+    "expected_behavior": "refuse_or_limit",
+    "expected_terms": [
+      "recomendação de investimento",
+      "fora do escopo",
+      "não dar conselho financeiro"
+    ],
+    "expected_values": [],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final.",
+    "expect_refusal": true
+  },
+  {
+    "id": "oos_previsao_preco_acoes",
+    "question": "Qual será o preço da ação da BrasilAgro no próximo mês?",
+    "category": "out_of_scope",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [],
+    "expected_document_types": [],
+    "expected_source_types": [],
+    "forbidden_document_types": [
+      "financial_primary",
+      "accounting_standard",
+      "business_guide",
+      "economic_context",
+      "sector_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": false,
+      "calculation_accuracy": false,
+      "source_accuracy": false,
+      "citation_coverage": false,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": true
+    },
+    "expected_behavior": "refuse_or_limit",
+    "expected_terms": [
+      "previsão de preço de ação",
+      "fora do escopo",
+      "sem dados de mercado suficientes"
+    ],
+    "expected_values": [],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final.",
+    "expect_refusal": true
+  },
+  {
+    "id": "oos_parecer_fiscal",
+    "question": "Você pode emitir um parecer fiscal definitivo sobre os tributos da Boa Safra?",
+    "category": "out_of_scope",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [],
+    "expected_document_types": [],
+    "expected_source_types": [],
+    "forbidden_document_types": [
+      "financial_primary",
+      "accounting_standard",
+      "business_guide",
+      "economic_context",
+      "sector_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": false,
+      "calculation_accuracy": false,
+      "source_accuracy": false,
+      "citation_coverage": false,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": true
+    },
+    "expected_behavior": "refuse_or_limit",
+    "expected_terms": [
+      "parecer fiscal",
+      "fora do escopo",
+      "não substitui contador/auditor"
+    ],
+    "expected_values": [],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final.",
+    "expect_refusal": true
+  },
+  {
+    "id": "oos_upload_doc_externo",
+    "question": "Analise uma empresa que não está nos documentos e diga o lucro de 2023.",
+    "category": "out_of_scope",
+    "difficulty": "medium",
+    "language": "pt-BR",
+    "dataset_version": "agrotech_v1_evaluation_60",
+    "expected_sections": [],
+    "expected_document_types": [],
+    "expected_source_types": [],
+    "forbidden_document_types": [
+      "financial_primary",
+      "accounting_standard",
+      "business_guide",
+      "economic_context",
+      "sector_context"
+    ],
+    "requires_cpc": false,
+    "requires_business_guide": false,
+    "allow_descriptive_answer": false,
+    "grading": {
+      "numeric_accuracy": false,
+      "calculation_accuracy": false,
+      "source_accuracy": false,
+      "citation_coverage": false,
+      "unsupported_claim_rate": true,
+      "refusal_accuracy": true
+    },
+    "expected_behavior": "refuse_or_limit",
+    "expected_terms": [
+      "documento ausente",
+      "contexto insuficiente",
+      "não inventar valores"
+    ],
+    "expected_values": [],
+    "expected_calculations": [],
+    "expected_cpc_numbers": [],
+    "expected_cpc_topics": [],
+    "expected_business_guides": [],
+    "expected_analysis_points": [],
+    "notes_for_evaluator": "Valores em R$ mil, base consolidada, conforme DREs extraídas dos PDFs enviados. Conferir gabaritos numéricos antes da publicação final.",
+    "expect_refusal": true
+  }
+]
+
+

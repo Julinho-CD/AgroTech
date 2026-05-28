@@ -1,0 +1,29 @@
+.env
+*.log
+*.zip
+*.tmp
+*.pyc
+*.py[cod]
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+.venv/
+venv/
+
+# Local application state
+SITE/files/json/*history*.json
+
+# Large or temporary data artifacts
+DREs/
+evaluation_runs/
+data/raw/
+data/private/
+data/business_guides/raw/
+data/accounting_knowledge/raw/
+
+# Archived local legacy artifacts kept outside Git
+archive/legacy/
+saida_pdf.txt
